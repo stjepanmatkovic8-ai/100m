@@ -1,0 +1,18 @@
+{
+  "name": "100m Sprint Career",
+  "short_name": "100m Sprint",
+  "description": "Karijerna igra muškog sprinta na 100 m s kvalifikacijama, polufinalom, finalom i rekordima.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
